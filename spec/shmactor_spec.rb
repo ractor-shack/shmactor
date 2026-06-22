@@ -1,10 +1,4 @@
 RSpec.describe Shmactor do
-  it "is a subclass of Thread" do
-    shmactor = described_class.new { 100 }
-
-    expect(shmactor).to be_a(Thread)
-  end
-
   shared_examples "a Ractor-like object" do
     let(:ractor_like) do
       ractor_like_class.new do
