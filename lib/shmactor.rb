@@ -2,12 +2,15 @@ require_relative "shmactor/port"
 
 class Shmactor
   def initialize(*args, &block)
-    @queue = Queue.new
+    @queue = Port.new
     @thread = Thread.new { instance_exec(*args, &block) }
   end
 
+  def send(...) = self.<<(...)
   def <<(object, move: false) = @queue << object
-  def receive = @queue.pop
+  def receive = @queue.receive
+  def default_port = @queue
+  def close = @queue.close
 
   def join
     @thread.join
