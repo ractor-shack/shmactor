@@ -1,31 +1,20 @@
 PATH
   remote: .
   specs:
-    ractor-shack-shmactor (0.0.1)
-      foobara (>= 0.0.136, < 2.0.0)
+    shmactor (0.0.1)
 
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.9.0)
-      public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.3)
     base64 (0.3.0)
-    bigdecimal (4.1.2)
     byebug (13.0.0)
       reline (>= 0.6.0)
     coderay (1.1.3)
-    crack (1.0.1)
-      bigdecimal
-      rexml
     date (3.5.1)
     diff-lcs (1.6.2)
     docile (1.4.1)
-    dotenv (3.2.0)
     erb (6.0.4)
-    extract-repo (1.0.0)
-      foobara (< 2.0.0)
-      foobara-sh-cli-connector (< 2.0.0)
     ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
@@ -37,101 +26,12 @@ GEM
     ffi (1.17.4-x86_64-darwin)
     ffi (1.17.4-x86_64-linux-gnu)
     ffi (1.17.4-x86_64-linux-musl)
-    foob (0.1.2)
-      foobara (>= 0.3.0, < 2.0.0)
-      foobara-command-generator (< 2.0.0)
-      foobara-domain-generator (< 2.0.0)
-      foobara-domain-mapper-generator (< 2.0.0)
-      foobara-empty-ruby-project-generator (< 2.0.0)
-      foobara-empty-typescript-react-project-generator (< 2.0.0)
-      foobara-local-files-crud-driver-generator (< 2.0.0)
-      foobara-mcp-connector-generator (< 2.0.0)
-      foobara-organization-generator (< 2.0.0)
-      foobara-rack-connector-generator (< 2.0.0)
-      foobara-redis-crud-driver-generator (< 2.0.0)
-      foobara-remote-imports-generator (< 2.0.0)
-      foobara-resque-connector-generator (< 2.0.0)
-      foobara-resque-scheduler-connector-generator (< 2.0.0)
-      foobara-sh-cli-connector (< 2.0.0)
-      foobara-sh-cli-connector-generator (< 2.0.0)
-      foobara-type-generator (< 2.0.0)
-      foobara-typescript-react-command-form-generator (< 2.0.0)
-      foobara-typescript-remote-command-generator (< 2.0.0)
-      foobify-rails-app (< 2.0.0)
-    foobara (0.5.10)
-      bigdecimal
-      foobara-lru-cache (< 2.0.0)
-      foobara-util (< 2.0.0)
-      inheritable-thread-vars (< 2.0.0)
-    foobara-command-generator (0.1.0)
-      foobara (>= 0.1.7, < 2.0.0)
-      foobara-files-generator (< 2.0.0)
-    foobara-domain-generator (0.0.3)
-      foobara
-      foobara-files-generator
-    foobara-domain-mapper-generator (0.0.4)
-      foobara
-      foobara-files-generator
-    foobara-dotenv-loader (0.0.3)
-      dotenv
-    foobara-empty-ruby-project-generator (1.0.4)
-      extract-repo (< 2.0.0)
-      foobara (>= 0.1.1, < 2.0.0)
-      foobara-files-generator (< 2.0.0)
-    foobara-empty-typescript-react-project-generator (0.2.0)
-      foobara (>= 0.1.1, < 2.0.0)
-      foobara-files-generator (< 2.0.0)
-    foobara-files-generator (0.1.2)
-      foobara (>= 0.1.1, < 2.0.0)
-    foobara-local-files-crud-driver-generator (0.0.3)
-      foobara
-      foobara-files-generator
-    foobara-lru-cache (1.0.0)
-    foobara-mcp-connector-generator (0.1.0)
-      foobara (>= 0.1.1, < 2.0.0)
-      foobara-files-generator (>= 0.1.0, < 2.0.0)
-    foobara-organization-generator (0.0.2)
-      foobara
-      foobara-files-generator
-    foobara-rack-connector-generator (0.0.11)
-      foobara
-      foobara-files-generator
-    foobara-redis-crud-driver-generator (0.1.0)
-      foobara-files-generator (< 2.0.0)
-    foobara-remote-imports-generator (0.0.3)
-      foobara
-      foobara-files-generator
-    foobara-resque-connector-generator (0.0.2)
-      foobara
-      foobara-files-generator
-    foobara-resque-scheduler-connector-generator (0.0.2)
-      foobara
-      foobara-files-generator
     foobara-rubocop-rules (1.0.13)
       rubocop
       rubocop-rspec
-    foobara-sh-cli-connector (1.1.4)
-      foobara (>= 0.1.1, < 2.0.0)
-      foobara-files-generator (< 2.0.0)
-    foobara-sh-cli-connector-generator (0.1.0)
-      foobara (>= 0.1.1)
-      foobara-files-generator (< 2.0.0)
     foobara-spec-helpers (0.1.0)
       foobara-util
-    foobara-type-generator (0.0.4)
-      foobara
-      foobara-files-generator
-    foobara-typescript-react-command-form-generator (1.3.0)
-      foobara (>= 0.1.1, < 2.0.0)
-      foobara-typescript-remote-command-generator (< 2.0.0)
-    foobara-typescript-remote-command-generator (1.4.0)
-      foobara (>= 0.1.16, < 2.0.0)
-      foobara-files-generator (< 2.0.0)
     foobara-util (1.0.8)
-    foobify-rails-app (0.0.13)
-      foobara (>= 0.3.0, < 2.0.0)
-      foobara-files-generator (< 2.0.0)
-      foobara-sh-cli-connector (< 2.0.0)
     formatador (1.2.3)
       reline
     guard (2.20.1)
@@ -149,8 +49,6 @@ GEM
       guard (~> 2.1)
       guard-compat (~> 1.1)
       rspec (>= 2.99.0, < 4.0)
-    hashdiff (1.2.1)
-    inheritable-thread-vars (0.0.3)
     io-console (0.8.2)
     irb (1.18.0)
       pp (>= 0.6.0)
@@ -190,7 +88,6 @@ GEM
     psych (5.4.0)
       date
       stringio
-    public_suffix (7.0.5)
     racc (1.8.1)
     rainbow (3.1.1)
     rake (13.4.2)
@@ -204,7 +101,6 @@ GEM
     regexp_parser (2.12.0)
     reline (0.6.3)
       io-console (~> 0.5)
-    rexml (3.4.4)
     rspec (3.13.2)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
@@ -259,11 +155,6 @@ GEM
     unicode-display_width (3.2.0)
       unicode-emoji (~> 4.1)
     unicode-emoji (4.2.0)
-    vcr (6.4.0)
-    webmock (3.26.2)
-      addressable (>= 2.8.0)
-      crack (>= 0.3.2)
-      hashdiff (>= 0.4.0, < 2.0.0)
 
 PLATFORMS
   aarch64-linux-gnu
@@ -279,39 +170,30 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  foob
-  foobara-dotenv-loader (< 2.0.0)
   foobara-rubocop-rules (>= 1.0.0)
   foobara-spec-helpers (< 2.0.0)
   guard-rspec
   irb
   pry
   pry-byebug
-  ractor-shack-shmactor!
   rake
   rspec
   rspec-its
   rubocop-rake
   rubocop-rspec
   ruby-prof
+  shmactor!
   simplecov
-  vcr
-  webmock
 
 CHECKSUMS
-  addressable (2.9.0) sha256=7fdf6ac3660f7f4e867a0838be3f6cf722ace541dd97767fa42bc6cfa980c7af
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
-  bigdecimal (4.1.2) sha256=53d217666027eab4280346fba98e7d5b66baaae1b9c3c1c0ffe89d48188a3fbd
   byebug (13.0.0) sha256=d2263efe751941ca520fa29744b71972d39cbc41839496706f5d9b22e92ae05d
   coderay (1.1.3) sha256=dc530018a4684512f8f38143cd2a096c9f02a1fc2459edcfe534787a7fc77d4b
-  crack (1.0.1) sha256=ff4a10390cd31d66440b7524eb1841874db86201d5b70032028553130b6d4c7e
   date (3.5.1) sha256=750d06384d7b9c15d562c76291407d89e368dda4d4fff957eb94962d325a0dc0
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
   docile (1.4.1) sha256=96159be799bfa73cdb721b840e9802126e4e03dfc26863db73647204c727f21e
-  dotenv (3.2.0) sha256=e375b83121ea7ca4ce20f214740076129ab8514cd81378161f11c03853fe619d
   erb (6.0.4) sha256=38e3803694be357fe2bfe312487c74beaf9fb4e5beb3e22498952fe1645b95d9
-  extract-repo (1.0.0) sha256=db2aebdf6bcc9591265f4405e026801277ffb0a338e94704dde2e44f8abf0e80
   ffi (1.17.4) sha256=bcd1642e06f0d16fc9e09ac6d49c3a7298b9789bcb58127302f934e437d60acf
   ffi (1.17.4-aarch64-linux-gnu) sha256=b208f06f91ffd8f5e1193da3cae3d2ccfc27fc36fba577baf698d26d91c080df
   ffi (1.17.4-aarch64-linux-musl) sha256=9286b7a615f2676245283aef0a0a3b475ae3aae2bb5448baace630bb77b91f39
@@ -323,39 +205,13 @@ CHECKSUMS
   ffi (1.17.4-x86_64-darwin) sha256=aa70390523cf3235096cf64962b709b4cfbd5c082a2cb2ae714eb0fe2ccda496
   ffi (1.17.4-x86_64-linux-gnu) sha256=9d3db14c2eae074b382fa9c083fe95aec6e0a1451da249eab096c34002bc752d
   ffi (1.17.4-x86_64-linux-musl) sha256=3fdf9888483de005f8ef8d1cf2d3b20d86626af206cbf780f6a6a12439a9c49e
-  foob (0.1.2) sha256=0d9f7d7a059373a9740ec8f989a9f0a4dc272fec726732eb45af01147761648f
-  foobara (0.5.10) sha256=f40391dd1e30141916191f423f9993c3f231da4090e6aa767eb87e63251cd959
-  foobara-command-generator (0.1.0) sha256=845b5f728cc92a35d2ced0046e232644a1d4c5e43846d902be3585b6de2051af
-  foobara-domain-generator (0.0.3) sha256=d6071e56d937103ff4171cc9746412da4ccf7870a3c0397d1c7b19b6ee2990ab
-  foobara-domain-mapper-generator (0.0.4) sha256=74da1948484c3688ab2c7eade6653e9b41de4d495dc74e4a0986577a6b1e60e3
-  foobara-dotenv-loader (0.0.3) sha256=04ad7c088dbcd1b81fc1bab01f4016b1237db1745753785700cb854180b09792
-  foobara-empty-ruby-project-generator (1.0.4) sha256=3893723ed07cc9346f3899c3fc6995a0bc8ca7b6ed13966a98eb6b88bc68f902
-  foobara-empty-typescript-react-project-generator (0.2.0) sha256=ccbae7d6aec7d44ccc060f82e98bc8fd60279325507f8af182590337ecd03963
-  foobara-files-generator (0.1.2) sha256=85213b8dd7b060ca997ee48012eb069b8106ed2443addc2570d7dfade155f3f1
-  foobara-local-files-crud-driver-generator (0.0.3) sha256=c9a6c7472c21eeefeb5ea950c89f8f3490dc1a10e6ed2ca89c0854b00bed6810
-  foobara-lru-cache (1.0.0) sha256=ff9716e011a4642382dc0e1fd7a80751134b1fbf97d180fd333472a5d20f2029
-  foobara-mcp-connector-generator (0.1.0) sha256=a4e82267b28737a18221d05df139bfcc48f493f9484f8d53cd657399d2903637
-  foobara-organization-generator (0.0.2) sha256=896bdfe876a1d94f289964d9fe1fe3b81a43e552137eec3e2cf1ef5df576df2e
-  foobara-rack-connector-generator (0.0.11) sha256=627a7fa2c8deb43b3a06b53327b24c1d2376bfe7e65f79f9af27d33463b6c587
-  foobara-redis-crud-driver-generator (0.1.0) sha256=0eb07f3d476631ece41245036db18ede0c6ebed639d5656bd24e3211972c2caa
-  foobara-remote-imports-generator (0.0.3) sha256=5f782077e534f0535b749ba407e3294d8cff9fd34703428c234c13ad9ca14c58
-  foobara-resque-connector-generator (0.0.2) sha256=bfd4666569ff3250a04da6a619fc1f158f8d3b73fd1587affbaf0df925fee7be
-  foobara-resque-scheduler-connector-generator (0.0.2) sha256=a7c6251f3c5d618374d296a8ef499dec4a4485cc43337c52c08a515a56d8925c
   foobara-rubocop-rules (1.0.13) sha256=245dc3370c89711c04891f3de58c2c6241d00f2101311e4ee3b4268a937fb600
-  foobara-sh-cli-connector (1.1.4) sha256=ecd668b9a9b546e40133afc919f8a56fa2e5ac9a2905c6fd11dbba53bed824d3
-  foobara-sh-cli-connector-generator (0.1.0) sha256=b1d77408c6e6c56492a15a2eeb545ca096182222219d1581b49c136bf146c148
   foobara-spec-helpers (0.1.0) sha256=ba9f7e635046f28e3789c3adcd5272d1372d14d80bd126f91b4d313d784c5b8a
-  foobara-type-generator (0.0.4) sha256=51d08bbc50dfcde935d45a3cceb035dc0bae71e761c8aba03288573d5f7bc811
-  foobara-typescript-react-command-form-generator (1.3.0) sha256=325a844a73de50326822d99e00e9dbc3fae4f9a89b37bc3f7a484f639b0fb0d0
-  foobara-typescript-remote-command-generator (1.4.0) sha256=9793031710258da37c7765a06a30335293a04598b57f23713e8570daa6f1f25c
   foobara-util (1.0.8) sha256=8f91f08619a516170f6b1070ed089c210be9906cf33dd1b5640bfd4618ae7fa8
-  foobify-rails-app (0.0.13) sha256=62c42768633d41867a675fde4dc214305f5815ed18b752679f3e16754cb7765b
   formatador (1.2.3) sha256=19fa898133c2c26cdbb5d09f6998c1e137ad9427a046663e55adfe18b950d894
   guard (2.20.1) sha256=ab9cd7873854e6b76080c0589f781ff3e390e441bdda20165804df54f977015a
   guard-compat (1.2.1) sha256=3ad21ab0070107f92edfd82610b5cdc2fb8e368851e72362ada9703443d646fe
   guard-rspec (4.7.3) sha256=a47ba03cbd1e3c71e6ae8645cea97e203098a248aede507461a43e906e2f75ca
-  hashdiff (1.2.1) sha256=9c079dbc513dfc8833ab59c0c2d8f230fa28499cc5efb4b8dd276cf931457cd1
-  inheritable-thread-vars (0.0.3) sha256=2fe4296a625a0abd8174e39003a0a5a6635def31ddfe2c229921a219ba9e0724
   io-console (0.8.2) sha256=d6e3ae7a7cc7574f4b8893b4fca2162e57a825b223a177b7afa236c5ef9814cc
   irb (1.18.0) sha256=de9454a0703a54704b9811a5ef31a60c86949fbf4013fcf244fabc7c775248e3
   json (2.19.9) sha256=9b9025b7cdddafa38d316eca0b2358488e42d417045c1b90d216a9fefe46b79a
@@ -376,9 +232,7 @@ CHECKSUMS
   pry (0.16.0) sha256=d76c69065698ed1f85e717bd33d7942c38a50868f6b0673c636192b3d1b6054e
   pry-byebug (3.12.0) sha256=594e094ae8a8390a7ad4c7b36ae36e13304ed02664c67417d108dc5f7213d1b7
   psych (5.4.0) sha256=14f72d69a611af663d7d70e4a7b67d9eb1f3ae9f8d916b478961d5a0075ba5b7
-  public_suffix (7.0.5) sha256=1a8bb08f1bbea19228d3bed6e5ed908d1cb4f7c2726d18bd9cadf60bc676f623
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
-  ractor-shack-shmactor (0.0.1)
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
   rb-fsevent (0.11.2) sha256=43900b972e7301d6570f64b850a5aa67833ee7d87b458ee92805d56b7318aefe
@@ -386,7 +240,6 @@ CHECKSUMS
   rdoc (7.2.0) sha256=8650f76cd4009c3b54955eb5d7e3a075c60a57276766ebf36f9085e8c9f23192
   regexp_parser (2.12.0) sha256=35a916a1d63190ab5c9009457136ae5f3c0c7512d60291d0d1378ba18ce08ebb
   reline (0.6.3) sha256=1198b04973565b36ec0f11542ab3f5cfeeec34823f4e54cebde90968092b1835
-  rexml (3.4.4) sha256=19e0a2c3425dfbf2d4fc1189747bdb2f849b6c5e74180401b15734bc97b5d142
   rspec (3.13.2) sha256=206284a08ad798e61f86d7ca3e376718d52c0bc944626b2349266f239f820587
   rspec-core (3.13.6) sha256=a8823c6411667b60a8bca135364351dda34cd55e44ff94c4be4633b37d828b2d
   rspec-expectations (3.13.5) sha256=33a4d3a1d95060aea4c94e9f237030a8f9eae5615e9bd85718fe3a09e4b58836
@@ -400,6 +253,7 @@ CHECKSUMS
   ruby-prof (2.0.4) sha256=42190ff6870e055a9d58b39df63e83442113ef7169c0e27b599942c3f15d1435
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   shellany (0.0.1) sha256=0e127a9132698766d7e752e82cdac8250b6adbd09e6c0a7fbbb6f61964fedee7
+  shmactor (0.0.1)
   simplecov (0.22.0) sha256=fe2622c7834ff23b98066bb0a854284b2729a569ac659f82621fc22ef36213a5
   simplecov-html (0.13.2) sha256=bd0b8e54e7c2d7685927e8d6286466359b6f16b18cb0df47b508e8d73c777246
   simplecov_json_formatter (0.1.4) sha256=529418fbe8de1713ac2b2d612aa3daa56d316975d307244399fa4838c601b428
@@ -408,8 +262,6 @@ CHECKSUMS
   tsort (0.2.0) sha256=9650a793f6859a43b6641671278f79cfead60ac714148aabe4e3f0060480089f
   unicode-display_width (3.2.0) sha256=0cdd96b5681a5949cdbc2c55e7b420facae74c4aaf9a9815eee1087cb1853c42
   unicode-emoji (4.2.0) sha256=519e69150f75652e40bf736106cfbc8f0f73aa3fb6a65afe62fefa7f80b0f80f
-  vcr (6.4.0) sha256=077ac92cc16efc5904eb90492a18153b5e6ca5398046d8a249a7c96a9ea24ae6
-  webmock (3.26.2) sha256=774556f2ea6371846cca68c01769b2eac0d134492d21f6d0ab5dd643965a4c90
 
 RUBY VERSION
   ruby 4.0.5

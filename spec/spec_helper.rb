@@ -1,5 +1,3 @@
-ENV["FOOBARA_ENV"] = "test"
-
 require "bundler/setup"
 
 require "pry"
@@ -7,7 +5,6 @@ require "pry-byebug"
 require "rspec/its"
 
 require_relative "support/simplecov"
-require_relative "../boot/start"
 
 RSpec.configure do |config|
   config.filter_run_when_matching :focus
@@ -21,4 +18,3 @@ end
 Dir["#{__dir__}/support/**/*.rb"].each { |f| require f }
 
 require "foobara/spec_helpers/all"
-require_relative "../boot/finish"
