@@ -1,6 +1,11 @@
 require_relative "shmactor/port"
 
 class Shmactor
+  class << self
+    def activate! = @activated = true
+    def activated? = @activated
+  end
+
   def initialize(*args, &block)
     @queue = Port.new
     @thread = Thread.new { instance_exec(*args, &block) }
