@@ -6,7 +6,7 @@ Gem::Specification.new do |spec|
   spec.authors = ["Miles Georgi"]
   spec.email = ["azimux@gmail.com"]
 
-  spec.summary = "Get Simplecov coverage on your ractor code for now"
+  spec.summary = "Get Simplecov coverage on your ractor code (for now)"
   spec.homepage = "https://github.com/ractor-shack/shmactor"
   spec.license = "MPL-2.0"
   spec.required_ruby_version = ShmactorVersion::MINIMUM_RUBY_VERSION
@@ -17,7 +17,6 @@ Gem::Specification.new do |spec|
 
   spec.files = Dir[
     "lib/**/*",
-    "src/**/*",
     "LICENSE*.txt",
     "README.md",
     "CHANGELOG.md"

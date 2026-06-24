@@ -1,4 +1,5 @@
 require_relative "shmactor/port"
+require_relative "shmactor/closed_error"
 
 class Shmactor
   class << self
