@@ -7,7 +7,9 @@ RSpec.describe Shmactor do
         return_port = receive
 
         loop do
+          # :nocov:
           case receive
+          # :nocov:
           in :set, new_value
             value = new_value
           in :get
