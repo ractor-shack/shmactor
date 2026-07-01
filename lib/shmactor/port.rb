@@ -1,4 +1,5 @@
 require_relative "closed_error"
+require_relative "queue"
 
 class Shmactor
   class Port
